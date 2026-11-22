@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Tidewright · A lighthouse for unfinished books</title>
+<meta name="description" content="Tidewright is a twelve-week writing residency in a working lighthouse. Six rooms, one lamp, no signal." />
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<a class="skip" href="#residency">Skip to content</a>
+
+<header class="hero" id="top">
+  <div class="scene" aria-hidden="true">
+    <svg class="scene__back" id="scene-back"></svg>
+    <canvas class="moon" id="moon" data-image-particles="manual" data-hover="fall" data-gap="7" data-fit="0.62"
+      data-font="VT323" data-colors="#f3ead3,#ffa040" aria-hidden="true"
+      data-glyphs="the tide writes what the night forgets and the lamp keeps the page lit until morning. salt on the sill, ink on the hands, one small light for every unfinished book. write it down before the sea takes it back. keep the lamp, keep the log, keep going. "></canvas>
+    <svg class="scene__front" id="scene-front"></svg>
+    <canvas class="lamp-motes" id="lamp-motes" data-particles="manual" data-count="650"
+      data-colors="#ffd48a,#f6c27a,#fff1cf" data-shape="dot" data-drift="up" data-speed=".38" data-scale="1.7" data-glow data-touch="18"></canvas>
+    <canvas data-particles data-count="55" data-colors="#f6c27a,#efe4c8" data-shape="mix"
+      data-glyphs="aeinorstw" data-font="'Instrument Serif'" data-drift="up" data-speed=".8" data-glow></canvas>
+  </div>
+
+  <div class="pills">
+    <button class="pill" data-ui-toggle data-label-on="Show UI" data-label-off="Hide UI" type="button">Hide UI</button>
+    <button class="pill pill--sound" data-sound-toggle data-label-on="♪ Sound on" data-label-off="♪ Sound off" type="button">♪ Sound off</button>
+  </div>
+
+  <nav class="nav" data-ui aria-label="Main">
+    <a class="nav__logo" href="#top" aria-label="Tidewright home">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 5h-6zM9.5 8h5l1.5 14h-8z" fill="currentColor"/></svg>
+    </a>
+    <a href="#residency">Residency</a>
+    <a href="#seasons">Seasons</a>
+    <a href="#journal">Journal</a>
+    <a class="nav__cta" href="#apply">Apply</a>
+  </nav>
+
+  <div class="hero__copy" data-ui>
+    <p class="eyebrow"><span class="eyebrow__icon" aria-hidden="true">◐</span> 57°N · a residency at the edge of the chart</p>
+    <h1 data-reveal="lines">A lighthouse<br /><em>for unfinished books.</em></h1>
+  </div>
+  <p class="hero__note" data-ui>Spring keepers 2027<br />Six rooms · twelve weeks · no signal</p>
+  <p class="hero__hint" data-ui aria-hidden="true">Sound on, then touch the moon<br />and the lights by the lamp</p>
+</header>
+
+<div class="below" data-creature="page" data-trail="#a6e6ef" data-trail-edge="#1b5868" data-trail-size="46">
+  <svg data-creature-sprite class="inkling" viewBox="0 0 200 220" width="132" aria-hidden="true">
+      <g stroke="#3f62b5" stroke-width="14" stroke-linecap="round" fill="none">
+        <path d="M62 132 C52 162 30 172 38 198 C42 208 54 206 52 196" />
+        <path d="M86 140 C86 170 70 184 80 206 C84 214 94 210 90 202" />
+        <path d="M114 140 C114 170 128 184 120 206 C116 214 106 210 110 202" />
+        <path d="M138 132 C148 158 162 166 160 186" />
+      </g>
+      <g transform="rotate(-38 168 168)">
+        <path d="M168 196 L168 92" stroke="#3a2a1a" stroke-width="3" stroke-linecap="round" />
+        <path d="M168 96 C186 112 188 150 168 176 C150 150 152 112 168 96 Z" fill="#efe4c8" stroke="#3f62b5" stroke-width="3" />
+        <path d="M168 104 L168 172 M168 120 L178 112 M168 136 L180 128 M168 152 L178 146 M168 120 L158 112 M168 136 L156 128" stroke="#3f62b5" stroke-width="1.6" fill="none" />
+      </g>
+      <circle cx="160" cy="186" r="11" fill="#3f62b5" />
+      <path d="M100 18 C150 18 172 58 168 98 C165 128 146 146 100 146 C54 146 35 128 32 98 C28 58 50 18 100 18 Z" fill="#3f62b5" />
+      <ellipse cx="76" cy="52" rx="18" ry="9" fill="#7d9be6" transform="rotate(-24 76 52)" />
+      <circle cx="80" cy="98" r="16" fill="#f4ecd8" /><circle cx="120" cy="98" r="16" fill="#f4ecd8" />
+      <circle cx="84" cy="102" r="8" fill="#0b1020" /><circle cx="124" cy="102" r="8" fill="#0b1020" />
+      <circle cx="87" cy="98" r="2.6" fill="#fff" /><circle cx="127" cy="98" r="2.6" fill="#fff" />
+      <ellipse cx="60" cy="120" rx="9" ry="5" fill="#f2a03d" opacity=".75" /><ellipse cx="140" cy="120" rx="9" ry="5" fill="#f2a03d" opacity=".75" />
+      <path d="M93 122 Q100 129 107 122" stroke="#f4ecd8" stroke-width="3" fill="none" stroke-linecap="round" />
+    </svg>
+<main>
+  <section class="intro" id="residency">
+    <p class="label">01 · The residency</p>
+    <p class="intro__lead" data-reveal="lines">Six writers. One island. Twelve weeks without signal, and a lamp that someone has to light every night.</p>
+    <div class="intro__cols" data-stagger>
+      <article>
+        <h3>The room</h3>
+        <p>Each keeper gets a whitewashed room in the old crew house, a desk that faces the water, and a stove. Nothing else is asked of the room.</p>
+      </article>
+      <article>
+        <h3>The lamp</h3>
+        <p>The rota is the only rule. One night a week you climb the 117 steps, light the lamp and write the log. Most people say it's the best page they write all week.</p>
+      </article>
+      <article>
+        <h3>The boat</h3>
+        <p>The supply boat comes on Thursdays, weather allowing. It brings bread, letters and, once a season, an editor who reads what you've made.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="seasons" id="seasons">
+    <div class="seasons__head">
+      <p class="label">02 · Seasons</p>
+      <h2 data-reveal="lines">Three ways to be<br /><em>cut off from the world.</em></h2>
+    </div>
+    <div class="seasons__grid">
+      <article class="season" data-clip="up">
+        <div class="season__art" data-art="spring"></div>
+        <p class="season__meta">Mar – May</p>
+        <h3>Spring keepers</h3>
+        <p>Long light, nesting terns, the first warm stone of the year. For people starting something.</p>
+      </article>
+      <article class="season" data-clip="up">
+        <div class="season__art" data-art="storm"></div>
+        <p class="season__meta">Sep – Nov</p>
+        <h3>Storm keepers</h3>
+        <p>The sea gets loud and the boat gets late. For people finishing something they're scared of.</p>
+      </article>
+      <article class="season" data-clip="up">
+        <div class="season__art" data-art="winter"></div>
+        <p class="season__meta">Dec – Feb</p>
+        <h3>Winter keepers</h3>
+        <p>Six hours of daylight and a very bright lamp. For poets, mostly. They know why.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="journal" id="journal">
+    <p class="label">03 · From the log</p>
+    <blockquote data-reveal="lines">“Wind NW, force 6. Lamp lit 16:52. Wrote the ending I'd been avoiding since March. Gulls unimpressed.”</blockquote>
+    <p class="journal__by">Keeper's log, night 61</p>
+  </section>
+
+  <section class="apply" id="apply">
+
+    <div class="apply__inner">
+      <p class="label">04 · Applications</p>
+      <h2 data-reveal="lines">Write to<br /><em>the keeper.</em></h2>
+      <p class="apply__copy">Send ten pages and a paragraph about the book you can't finish anywhere else. Spring applications close on 14 February. The residency is free; the boat is not seasick-proof.</p>
+      <a class="btn" href="mailto:keeper@tidewright.example" data-magnetic="0.3">Apply for spring <span aria-hidden="true">→</span></a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <span>Tidewright Light, Outer Skerry</span>
+  <span>A fictional brand built with Site Director</span>
+  <a href="#top">Back to the light ↑</a>
+</footer>
+</div>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
