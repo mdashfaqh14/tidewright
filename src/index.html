@@ -9,18 +9,24 @@
 </head>
 <body>
 <a class="skip" href="#residency">Skip to content</a>
+<div class="loader" id="loader" aria-hidden="true">
+  <p class="loader__mark">Tidewright</p>
+  <div class="loader__bar"><i id="loader-bar"></i></div>
+  <p class="loader__text">Lighting the lamp <span id="loader-n">000</span></p>
+  <div class="loader__lamp"></div>
+</div>
+<div class="grain" aria-hidden="true"></div>
 
 <header class="hero" id="top">
   <div class="scene" aria-hidden="true">
     <svg class="scene__back" id="scene-back"></svg>
-    <canvas class="moon" id="moon" data-image-particles="manual" data-hover="fall" data-gap="7" data-fit="0.62"
-      data-font="VT323" data-colors="#f3ead3,#ffa040" aria-hidden="true"
-      data-glyphs="the tide writes what the night forgets and the lamp keeps the page lit until morning. salt on the sill, ink on the hands, one small light for every unfinished book. write it down before the sea takes it back. keep the lamp, keep the log, keep going. "></canvas>
+    <canvas class="moon" id="moon" data-image-particles="manual" data-hover="fall" data-gap="7" data-font-size="7.5" data-line-height="1.2"
+      data-fit="0.96" data-align="top" data-floor="none" data-rain="150" data-wind="-0.5" data-glow="1.5"
+      data-font="'Hiragino Sans', 'Yu Gothic', 'YuGothic', 'Meiryo', 'Noto Sans JP', 'Noto Sans CJK JP', sans-serif"
+      data-colors="#e4ebee,#ffa040" aria-hidden="true"
+      data-glyphs="灯台のあかりは夜ごとに書きかけの本を照らす。潮は夜が忘れたことを書き、雨はことばを海へかえす。塩と墨と小さな光。書きとめよう、波がさらう前に。灯をまもり、日誌をつけ、書きつづける。"></canvas>
     <svg class="scene__front" id="scene-front"></svg>
-    <canvas class="lamp-motes" id="lamp-motes" data-particles="manual" data-count="650"
-      data-colors="#ffd48a,#f6c27a,#fff1cf" data-shape="dot" data-drift="up" data-speed=".38" data-scale="1.7" data-glow data-touch="18"></canvas>
-    <canvas data-particles data-count="55" data-colors="#f6c27a,#efe4c8" data-shape="mix"
-      data-glyphs="aeinorstw" data-font="'Instrument Serif'" data-drift="up" data-speed=".8" data-glow></canvas>
+    <canvas class="beam-motes" id="beam-motes" aria-hidden="true"></canvas>
   </div>
 
   <div class="pills">
@@ -39,11 +45,17 @@
   </nav>
 
   <div class="hero__copy" data-ui>
-    <p class="eyebrow"><span class="eyebrow__icon" aria-hidden="true">◐</span> 57°N · a residency at the edge of the chart</p>
-    <h1 data-reveal="lines">A lighthouse<br /><em>for unfinished books.</em></h1>
+    <p class="eyebrow"><span class="eyebrow__icon" aria-hidden="true">◐</span><span class="eyebrow__text">Spring keepers 2027 · applications open</span></p>
+    <h1 class="hero__title">A lighthouse<br /><em>for unfinished</em><br /><em>books.</em></h1>
+    <p class="hero__sub">Six rooms. Twelve weeks. No signal. One lamp to light every night.</p>
+    <div class="hero__actions">
+      <a class="btn btn--sm" href="#apply" data-magnetic="0.25"><span>Apply for spring</span> <i aria-hidden="true">→</i></a>
+      <a class="hero__link" href="#residency">The residency</a>
+    </div>
   </div>
-  <p class="hero__note" data-ui>Spring keepers 2027<br />Six rooms · twelve weeks · no signal</p>
-  <p class="hero__hint" data-ui aria-hidden="true">Sound on, then touch the moon<br />and the lights by the lamp</p>
+  <p class="hero__note" data-ui>57°12′N · 6°18′W<span class="hero__place"><br />Outer Skerry lighthouse</span></p>
+  <div class="hero__scroll" data-ui aria-hidden="true"><span>Scroll</span><i></i></div>
+  <p class="hero__hint" data-ui aria-hidden="true">Move to turn the lamp.<br />Sound on, then touch the light</p>
 </header>
 
 <div class="below" data-creature="page" data-trail="#a6e6ef" data-trail-edge="#1b5868" data-trail-size="46">
@@ -70,72 +82,89 @@
     </svg>
 <main>
   <section class="intro" id="residency">
-    <p class="label">01 · The residency</p>
-    <p class="intro__lead" data-reveal="lines">Six writers. One island. Twelve weeks without signal, and a lamp that someone has to light every night.</p>
-    <div class="intro__cols" data-stagger>
-      <article>
-        <h3>The room</h3>
-        <p>Each keeper gets a whitewashed room in the old crew house, a desk that faces the water, and a stove. Nothing else is asked of the room.</p>
-      </article>
-      <article>
-        <h3>The lamp</h3>
-        <p>The rota is the only rule. One night a week you climb the 117 steps, light the lamp and write the log. Most people say it's the best page they write all week.</p>
-      </article>
-      <article>
-        <h3>The boat</h3>
-        <p>The supply boat comes on Thursdays, weather allowing. It brings bread, letters and, once a season, an editor who reads what you've made.</p>
-      </article>
+    <p class="label"><span>(01)</span> The residency <i></i></p>
+    <p class="intro__lead" data-fill>Six writers. One island. Twelve weeks <em>without signal,</em> and a lamp that someone has to light <em>every single night.</em></p>
+
+    <div class="facts">
+      <div class="fact"><b><span data-count="117">117</span></b><span>steps up to the lamp</span></div>
+      <div class="fact"><b><span data-count="6">6</span></b><span>rooms, one stove each</span></div>
+      <div class="fact"><b><span data-count="12">12</span></b><span>weeks without signal</span></div>
+      <div class="fact"><b><span data-count="0">0</span></b><span>fees. The residency is free</span></div>
+    </div>
+
+    <div class="days">
+      <div class="days__title">
+        <p class="label label--small">The days</p>
+        <h2 data-reveal="lines">Nothing is asked of you <em>except the lamp.</em></h2>
+      </div>
+      <ol class="days__list">
+        <li data-clip="up"><span class="days__n">I.</span><div><h3>The room</h3><p>A whitewashed room in the old crew house, a desk that faces the water, and a stove. Nothing else is asked of the room.</p></div></li>
+        <li data-clip="up"><span class="days__n">II.</span><div><h3>The lamp</h3><p>The rota is the only rule. One night a week you climb the 117 steps, light the lamp and write the log. Most keepers say it's the best page they write all week.</p></div></li>
+        <li data-clip="up"><span class="days__n">III.</span><div><h3>The boat</h3><p>The supply boat comes on Thursdays, weather allowing. It brings bread, letters and, once a season, an editor who reads what you've made.</p></div></li>
+      </ol>
     </div>
   </section>
 
   <section class="seasons" id="seasons">
-    <div class="seasons__head">
-      <p class="label">02 · Seasons</p>
-      <h2 data-reveal="lines">Three ways to be<br /><em>cut off from the world.</em></h2>
-    </div>
-    <div class="seasons__grid">
-      <article class="season" data-clip="up">
-        <div class="season__art" data-art="spring"></div>
-        <p class="season__meta">Mar – May</p>
-        <h3>Spring keepers</h3>
-        <p>Long light, nesting terns, the first warm stone of the year. For people starting something.</p>
-      </article>
-      <article class="season" data-clip="up">
-        <div class="season__art" data-art="storm"></div>
-        <p class="season__meta">Sep – Nov</p>
-        <h3>Storm keepers</h3>
-        <p>The sea gets loud and the boat gets late. For people finishing something they're scared of.</p>
-      </article>
-      <article class="season" data-clip="up">
-        <div class="season__art" data-art="winter"></div>
-        <p class="season__meta">Dec – Feb</p>
-        <h3>Winter keepers</h3>
-        <p>Six hours of daylight and a very bright lamp. For poets, mostly. They know why.</p>
-      </article>
+    <div class="seasons__pin">
+      <div class="seasons__head">
+        <p class="label"><span>(02)</span> Seasons <i></i></p>
+        <h2 data-reveal="lines">Three ways to be <em>cut off from the world.</em></h2>
+        <p class="seasons__count"><span id="season-n">01</span> / 03</p>
+      </div>
+      <div class="seasons__track" id="season-track">
+        <article class="panel">
+          <div class="panel__art" data-art="spring"></div>
+          <div class="panel__cap"><p class="panel__meta">Mar – May · 12 weeks</p><h3>Spring keepers</h3><p>Long light, nesting terns, the first warm stone of the year. For people <em>starting</em> something.</p></div>
+        </article>
+        <article class="panel">
+          <div class="panel__art" data-art="storm"></div>
+          <div class="panel__cap"><p class="panel__meta">Sep – Nov · 12 weeks</p><h3>Storm keepers</h3><p>The sea gets loud and the boat gets late. For people <em>finishing</em> something they're scared of.</p></div>
+        </article>
+        <article class="panel">
+          <div class="panel__art" data-art="winter"></div>
+          <div class="panel__cap"><p class="panel__meta">Dec – Feb · 12 weeks</p><h3>Winter keepers</h3><p>Six hours of daylight and a very bright lamp. For <em>poets,</em> mostly. They know why.</p></div>
+        </article>
+      </div>
     </div>
   </section>
 
   <section class="journal" id="journal">
-    <p class="label">03 · From the log</p>
-    <blockquote data-reveal="lines">“Wind NW, force 6. Lamp lit 16:52. Wrote the ending I'd been avoiding since March. Gulls unimpressed.”</blockquote>
-    <p class="journal__by">Keeper's log, night 61</p>
+    <div class="journal__beam" aria-hidden="true"></div>
+    <p class="label"><span>(03)</span> From the keeper's log <i></i></p>
+    <blockquote data-fill>“Wind north-west, force six. Lamp lit at 16:52. Wrote the ending I'd been avoiding <em>since March.</em> Gulls unimpressed.”</blockquote>
+    <p class="journal__by">— Keeper's log, night 61</p>
+    <ul class="log" aria-label="More entries from the log">
+      <li><span>Night 12</span>Fog all day. Read the whole of the previous keeper's log instead of working. Worth it.</li>
+      <li><span>Night 38</span>Boat late. Bread gone. Finished chapter nine on oatcakes and spite.</li>
+      <li><span>Night 77</span>Clear sky. Counted the steps again: still 117. The book is done.</li>
+    </ul>
   </section>
 
   <section class="apply" id="apply">
-
     <div class="apply__inner">
-      <p class="label">04 · Applications</p>
+      <p class="label label--center"><span>(04)</span> Applications</p>
       <h2 data-reveal="lines">Write to<br /><em>the keeper.</em></h2>
-      <p class="apply__copy">Send ten pages and a paragraph about the book you can't finish anywhere else. Spring applications close on 14 February. The residency is free; the boat is not seasick-proof.</p>
-      <a class="btn" href="mailto:keeper@tidewright.example" data-magnetic="0.3">Apply for spring <span aria-hidden="true">→</span></a>
+      <p class="apply__copy">Send ten pages and a paragraph about the book you can't finish anywhere else. The boat is not seasick-proof.</p>
+      <dl class="terms">
+        <div><dt>Next residency</dt><dd>Spring keepers 2027</dd></div>
+        <div><dt>Applications close</dt><dd>14 February</dd></div>
+        <div><dt>Cost</dt><dd>Free, including the boat</dd></div>
+      </dl>
+      <a class="btn" href="#apply" data-magnetic="0.3"><span>Apply for spring</span> <i aria-hidden="true">→</i></a>
     </div>
   </section>
 </main>
 
 <footer class="foot">
-  <span>Tidewright Light, Outer Skerry</span>
-  <span>A fictional brand built with Site Director</span>
-  <a href="#top">Back to the light ↑</a>
+  <div class="foot__cols">
+    <p><b>Find us</b>Tidewright Light<br />Outer Skerry, 57°N</p>
+    <p><b>The boat</b>Thursdays, weather allowing<br />from the harbour at Port Ness</p>
+    <p><b>Letters</b>keeper@tidewright.example<br />Replies take a tide or two</p>
+    <p><b>Small print</b>A fictional residency.<br />Built with Site Director.</p>
+  </div>
+  <p class="foot__mark" aria-hidden="true">Tidewright</p>
+  <div class="foot__base"><span>© 2027 Tidewright Light</span><a href="#top">Back to the light ↑</a></div>
 </footer>
 </div>
 
